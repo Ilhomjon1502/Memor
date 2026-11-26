@@ -1,0 +1,10 @@
+# Yig'ilgan sayt: GitHub o'zi yig'adi
+dist/
+
+# Asl rasmlar: ichida shaxsiy skrinshotlar bor, internetga chiqmaydi
+rasmlar/
+
+# Kompyuterdagi shaxsiy sozlamalar
+.claude/
+__pycache__/
+.env
